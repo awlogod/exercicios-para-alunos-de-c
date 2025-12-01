@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/dede/Documents/Faculdade/Gabarito Lista Ex/output/ex14'
+relocations:     []
+...
